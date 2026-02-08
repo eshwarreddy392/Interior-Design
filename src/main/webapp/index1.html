@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+ body {
+    width:100%;    /* full viewport width */
+    height: 500px;
+    background-image: url(' images/tv2.jpg' ); /* <-- replace with your image path */
+    background-size: cover;       /* make it cover the full screen */
+    background-position: center;  /* center the image */
+    background-repeat: no-repeat; /* prevent tiling */
+    font-family: Arial, sans-serif;
+    color: #fff; /* white text for visibility */
+  }
+  /* Add padding to the entire form */
+  form {
+    padding: 20px; /* adds 20px padding on all four sides */
+    background-color: #fff;
+    margin: 10% 50% 50% 50%;
+    width: 300px;
+    border-radius: 8px;
+     position: relative; /* REQUIRED for z-index */
+  z-index: 100;
+     
+  }
+
+  /* Add padding inside input fields */
+  input {
+         background-color: red;  
+    display: block;
+    margin-bottom: 10px;
+    padding: 10px; /* adds 10px padding on all sides of input text */
+    width: 90%;
+  }
+
+  button {
+    padding: 10px 20px; /* top/bottom = 10px, left/right = 20px */
+    background-color: bule; 
+  }
+  a{
+  border:10px soild red;
+  }
+</style>
+</head>
+
+<body>
+<h1>Welcome To Interior Design </h1>
+
+   <form name="registration" method="post" action="RegisterController">
+   <input type ="text" name="firstname" id="fristname" placeholder="FRISTNAME">
+   
+   <input type ="text" name="username" id="username" placeholder="USERNAME">
+   <input type ="password" name="password" id="password" placeholder="PASSWORD">
+    <input type ="password" name="repassword" id="repassword" placeholder="REPASSWORD">
+
+   <button type="submit">submit</button>
+   <div>
+   <a href="login.html">login...</a>
+   <a href="updata.html">forgot password.....</a>
+   </div>
+   </form>
+
+</body>
+</html>
